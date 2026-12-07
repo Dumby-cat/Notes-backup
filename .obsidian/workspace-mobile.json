@@ -4,52 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "607bda524e8b6cf1",
+        "id": "466d69c3e4ce68e3",
         "type": "tabs",
         "children": [
           {
-            "id": "2ac7741a1ef5a3d6",
+            "id": "c24237b3b290877f",
             "type": "leaf",
             "state": {
-              "type": "pdf",
-              "state": {
-                "file": "笔记/电机拖动/ppt/变压器new.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "变压器new"
-            }
-          },
-          {
-            "id": "ecdfe6d5ba285687",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "教材/PDF/电机及拖动基础.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "电机及拖动基础"
-            }
-          }
-        ],
-        "currentTab": 1
-      },
-      {
-        "id": "8cf6e1d132ed13d9",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "8591b3982367708f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "笔记/电机拖动/电机拖动.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "电机拖动"
+              "title": "新标签页"
             }
           }
         ]
@@ -164,7 +129,7 @@
         "state": {
           "type": "outline",
           "state": {
-            "file": "教材/PDF/电机及拖动基础.pdf",
+            "file": "笔记/控制理论下/控制理论下.md",
             "followCursor": false,
             "showSearch": true,
             "searchQuery": ""
@@ -188,26 +153,26 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ecdfe6d5ba285687",
+  "active": "c24237b3b290877f",
   "lastOpenFiles": [
+    "笔记/控制理论下/控制理论下.md",
+    "笔记/控制理论下/images/clip32739601793848398132.htm",
+    "笔记/控制理论下/pdf/第2章 控制系统的状态空间表达式.pdf",
     "笔记/电机拖动/ppt/变压器new.pdf",
+    "笔记/电机拖动/电机拖动.md",
+    "教材/PDF/电机及拖动基础.pdf",
     "教材/PDF/计算机控制系统.pdf",
     "教材/计算机控制系统part1/full.md",
-    "笔记/电机拖动/电机拖动.md",
     "笔记/信号与系统/信号与系统.md",
-    "笔记/控制理论下/控制理论下.md",
     "笔记/计算机控制系统/计算机控制系统.md",
     "笔记/计算机控制系统/ppt/1 计算机控制系统概述.ppt",
     "笔记/计算机控制系统/ppt/5 z变换理论.ppt",
     "笔记/计算机控制系统/ppt/2 计算机控制系统的信号.ppt",
     "笔记/计算机控制系统/ppt/4 信号的恢复.ppt",
     "笔记/计算机控制系统/ppt/3 采样过程的数学描述及特性分析.ppt",
-    "笔记/计算机控制系统/ppt",
     "笔记/计算机控制系统/images/Pasted image 20261012113352.jpg",
     "笔记/计算机控制系统/images/Pasted image 20261012112930.jpg",
     "教材/电机及拖动基础part1/full.md",
-    "笔记/电机拖动/ppt/三相异步电机.pdf",
-    "笔记/电机拖动/ppt/交流电机绕组.pdf",
     "笔记/电机拖动/images/Pasted image 20261009115400.jpg",
     "笔记/电机拖动/images/Pasted image 20261009114331.jpg",
     "笔记/电机拖动/images/Pasted image 20261009103240.jpg",
